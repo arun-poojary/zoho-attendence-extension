@@ -1,0 +1,21 @@
+
+{
+  "manifest_version": 3,
+  "name": "Zoho Attendance Helper",
+  "version": "5.0.0",
+  "description": "Shows remaining attendance time on Zoho.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://hr.amt.in/amtstaff/zp*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
